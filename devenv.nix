@@ -1,5 +1,6 @@
 {
   pkgs,
+  multiverse,
   lib,
   config,
   inputs,
