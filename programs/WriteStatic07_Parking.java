@@ -1,3 +1,5 @@
+package programs;
+
 public class WriteStatic07_Parking {
   public static int parkingFee(int minutes) {
     int fee = 0;

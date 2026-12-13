@@ -1,3 +1,5 @@
+package programs;
+
 public class WriteStatic03_DaysInMonth {
   static int daysInMonth(int month) {
     switch (month) {

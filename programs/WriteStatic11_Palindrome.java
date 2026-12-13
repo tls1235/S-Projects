@@ -1,3 +1,5 @@
+package programs;
+
 public class WriteStatic11_Palindrome {
 
   private static int reverse(int original) {

@@ -1,3 +1,5 @@
+package programs;
+
 import java.util.Scanner;
 
 public class WriteStatic04_Buses {
@@ -10,12 +12,13 @@ public class WriteStatic04_Buses {
     return buses;
   }
   public static void main(String[] args) {
+    int test = 5;
+    System.out.println("test");
     int students1=sc.nextInt(), students2 = sc.nextInt(), capacity = sc.nextInt();
     System.out.println("students in grade 10: " + students1);
     System.out.println("students in grade 11: " + students2);
     System.out.println("seats in bus: " + capacity);
     System.out.println("buses for grade 10: " + buses(students1, capacity));
-    System.out.println("buses for grade 11: " + buses(students2, capacity));
     System.out.println("total buses: " + (buses(students1, capacity)+ buses(students2, capacity)));
   }
 }
