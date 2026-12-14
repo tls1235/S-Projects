@@ -1,4 +1,4 @@
-package programs;
+
 
 public class WriteStatic10_LeapYear {
   public static boolean isLeap(int year) {

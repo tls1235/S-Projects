@@ -1,4 +1,4 @@
-package programs;
+
 
 public class WriteStatic11_Palindrome {
 

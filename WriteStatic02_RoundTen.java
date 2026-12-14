@@ -1,4 +1,4 @@
-package programs;
+
 
 public class WriteStatic02_RoundTen {
   public static int roundToTen(int num){
