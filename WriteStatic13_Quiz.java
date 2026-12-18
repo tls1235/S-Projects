@@ -1,10 +1,9 @@
-
-
 import java.util.Scanner;
 
 public class WriteStatic13_Quiz {
   public static Scanner sc = new Scanner(System.in);
 
+  // takes two integers as inputs and asks the user to solve the multiplication between them. returns true if the user is correct and false if the user is incorrect
   public static boolean ask(int a, int b) {
     System.out.print(a + " * " + b + " = ");
     if (sc.nextInt() == a * b) {
