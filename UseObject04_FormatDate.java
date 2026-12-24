@@ -1,6 +1,10 @@
 public class UseObject04_FormatDate {
   public static String formatDate(String date) {
-    int lastIndexOfSeperator = date.lastIndexOf("-");
-    return (date.substring(date.lastIndexOf("-")) + date.substring(date.indexOf("-"), date.lastIndexOf("-")) + date.substring(date.lastIndexOf("-"))).replace('-', '/');
+    int firstSeperator = date.indexOf("-");
+    int secondSeperator = date.lastIndexOf("-");
+    String yyyy = date.substring(0, firstSeperator);
+    String mm = date.substring(firstSeperator + 1, secondSeperator);
+    String dd = date.substring(secondSeperator + 1);
+    return dd + "/" + mm + "/" + yyyy;
   }
 }
