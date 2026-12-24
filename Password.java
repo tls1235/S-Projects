@@ -36,6 +36,9 @@ public class Password {
     int length = password.length();
     String word = replaceCharsBack(password);
     word = switchFirstAndLastChars(word, length);
+    if (length%2!=0){
+      length++;
+    }
     return switchHalves(word, length);
   }
 
