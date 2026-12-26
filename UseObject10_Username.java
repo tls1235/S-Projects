@@ -12,6 +12,7 @@ public class UseObject10_Username {
     sc.close();
   }
 
+  // recieves the first and last name of a user(String) along with the year of birth(int) and returns a username for the user (String)
   public static String username(String first, String last, int year) {
     String yearAsString = "" + year;
     return (first.charAt(0) + last + yearAsString.substring(yearAsString.length() - 2)).toLowerCase();

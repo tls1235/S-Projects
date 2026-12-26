@@ -1,4 +1,5 @@
 public class UseObject04_FormatDate {
+  // recieves a date(String) in YYYY-MM-DD format and returns the date in DD/MM/YYYY format
   public static String formatDate(String date) {
     int firstSeperator = date.indexOf("-");
     int secondSeperator = date.lastIndexOf("-");
